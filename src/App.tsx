@@ -1,5 +1,6 @@
 import './styles/index.scss';
 import HomePage from './pages/HomePage';
+import SandboxPage from './pages/SandboxPage';
 import theme from './theme';
 import {ThemeProvider} from '@mui/material';
 import React from 'react';
@@ -11,6 +12,7 @@ export default function App() {
             <BrowserRouter>
                 <Routes>
                     <Route path="/" element={<HomePage />} />
+                    <Route path="/sandbox" element={<SandboxPage />} />
                 </Routes>
             </BrowserRouter>
         </ThemeProvider>
